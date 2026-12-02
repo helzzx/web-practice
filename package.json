@@ -1,0 +1,11 @@
+{
+  "name": "web-practice",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map scss/style.scss:assets/lesson4/style.css scss/legacy/style.scss:src/assets/styles/style.css scss/legacy/global.scss:src/assets/styles/global.css scss/legacy/utils.scss:src/assets/styles/utils.css scss/legacy/fonts.scss:src/assets/styles/fonts.css"
+  },
+  "devDependencies": {
+    "sass": "1.77.8"
+  }
+}
